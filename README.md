@@ -1,0 +1,2 @@
+# Gate-Surge
+Privacy Policy
